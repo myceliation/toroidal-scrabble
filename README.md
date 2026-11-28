@@ -92,6 +92,10 @@ js/vendor/three.min.js    Three.js r128 (MIT), vendored locally
 js/vendor/peerjs.min.js   PeerJS (MIT), vendored locally
 ```
 
+## License
+
+The game is released under the Viral Public License (VPL); see `LICENSE`. The vendored libraries in `js/vendor/` keep their own MIT licenses.
+
 ## Credits / open-source data
 
 - **ENABLE** word list — public domain (via <https://norvig.com/ngrams/enable1.txt>).
